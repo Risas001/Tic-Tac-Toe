@@ -1,0 +1,6 @@
+# Build-Ausgaben von Visual Studio
+bin/
+obj/
+.vs/
+*.user
+*.suo
