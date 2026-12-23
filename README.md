@@ -2,6 +2,8 @@
 
 Tic Tac Toe in C# (Windows Forms), entstanden im Fach Softwareentwicklung während meiner Fachhochschulreife (Schwerpunkt Informatik).
 
+Schulprojekt im Zweierteam. Die Programmierung lag bei mir, die Fehlersuche bei meinem Teampartner.
+
 ## Funktionen
 
 - Spielfeld und Bedienelemente werden im Code erzeugt
